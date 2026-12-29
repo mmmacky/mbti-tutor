@@ -1,0 +1,16 @@
+# Shared teaching profiles belong in Git. Session notes stay local.
+learning-history/
+learner-profile_*.md
+learner-profile.md
+private/
+*.local.md
+
+# Generated archives and local work files
+/dist/
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
