@@ -1,0 +1,5 @@
+# Keep local records out of Git when the skill is copied into another project.
+/learning-history/
+/private/
+/learner-profile*.md
+*.local.md
