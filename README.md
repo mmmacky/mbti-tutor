@@ -8,6 +8,17 @@ I built **MBTI Tutor** for Codex because I learn by connecting ideas. Sometimes 
   <img src="assets/infp-study-plan.png" width="680" alt="INFP study plan. One quick question. 37 tabs later, the INFP connects a butterfly, a leaf, and a planet. It’s all connected!">
 </p>
 
+## How one INFP learns
+
+In [Jung’s theory of types](https://www.jungpage.org/learn/resources/jung-s-psychology/852-introduction-to-jungs-psychology), *feeling* helps us judge what we value and *intuition* helps us see possibilities. In the [MBTI model](https://www.myersbriggs.org/unique-features-of-myers-briggs/type-dynamics-processes/), **introverted feeling (Fi)** is the INFP’s dominant function and **extraverted intuition (Ne)** plays a supporting role.
+
+For me, Fi asks, *“Why does this matter to me?”* Ne opens tab 37.
+
+I built the [INFP profile](skills/mbti-tutor/personal-profiles/INFP.md) around two of my own study habits.
+
+- **Build the logic.** I can recite a formula and still miss the clue that tells me when to use it. The tutor starts with the problem, then shows why each step works.
+- **Remember the page.** I flip through a notebook in my head. Sometimes “top left, beside the diagram” comes back before the answer does. The tutor keeps the layout familiar, then asks me to sketch it from memory.
+
 ## One butterfly, one word
 
 > **You** · `$mbti-tutor` I'm an INFP. My poetry quiz starts in five minutes. I've opened 37 tabs and I still mix up similes and metaphors.
@@ -18,7 +29,7 @@ I built **MBTI Tutor** for Codex because I learn by connecting ideas. Sometimes 
 >
 > **Tutor** · Exactly. Now go the other way. Can you turn “The moon is a night-light” into a simile?
 
-**Why this fits** · The INFP profile suggests visual cues and analogies. The tutor turns the meme into a memory cue, then lets you try a new sentence without a hint.
+**Why this fits** · The tutor borrows a picture you already remember, changes one word to show the difference, then lets you try it on a new sentence without a hint.
 
 ## Try it
 
