@@ -8,23 +8,17 @@ I built **MBTI Tutor** for Codex because I learn by connecting ideas. Sometimes 
   <img src="assets/infp-study-plan.png" width="680" alt="INFP study plan. One quick question. 37 tabs later, the INFP connects a butterfly, a leaf, and a planet. It’s all connected!">
 </p>
 
-## A lesson in 37 tabs
+## One butterfly, one word
 
-> **You** · `$mbti-tutor` I'm an INFP. I have ten minutes to learn directed graphs for a coding project. Somehow I went from reading about butterflies to reading about Saturn.
+> **You** · `$mbti-tutor` I'm an INFP. My poetry quiz starts in five minutes. I've opened 37 tabs and I still mix up similes and metaphors.
 >
-> **Tutor** · Let's use your tabs. Each page is a dot. Each link is a one-way arrow. Imagine these are the only links.
+> **Tutor** · Look at the butterfly above. “My mind is **like** a butterfly, flitting from tab to tab.” That's a simile. Read it again without **like**.
 >
-> `Butterflies → Leaves → Saturn`
+> **You** · “My mind **is** a butterfly, flitting from tab to tab.” Oh! Now it's a metaphor.
 >
-> You followed both arrows. Can you get back to **Butterflies**?
->
-> **You** · Sure, I'd hit Back twice.
->
-> **Tutor** · That works because your browser remembers the trip. A friend opens **Saturn** in a fresh tab. If we add `Saturn → Leaves`, which link does your friend still need to reach **Butterflies**?
->
-> **You** · `Leaves → Butterflies`. Let me code it myself.
->
-> **Tutor** · Try two tests. With the original links, your code should find a path to Saturn from Butterflies and none in reverse. Add both new links. Which result should change?
+> **Tutor** · Exactly. Now go the other way. Can you turn “The moon is a night-light” into a simile?
+
+**Why this fits** · The INFP profile suggests visual cues and analogies. The tutor turns the meme into a memory cue, then lets you try a new sentence without a hint.
 
 ## Try it
 
@@ -38,4 +32,4 @@ INFP, INFP-T, and INFP-A share the [default INFP profile](skills/mbti-tutor/pers
 
 Clone this repo and build your own **MBTI Tutor**. Add a Markdown file named after your type, such as `ENFP.md`, in [`personal-profiles/`](skills/mbti-tutor/personal-profiles/). The tutor will use it when you tell it your type.
 
-I'd love to hear how other types learn. [Send me an example on GitHub](https://github.com/mmmacky/mbti-tutor/issues/new). Share your MBTI type, what you got stuck on, and the explanation that finally made it click. 😜
+I'd love to hear how other types learn. [Join the conversation on GitHub Discussions](https://github.com/mmmacky/mbti-tutor/discussions) and share your MBTI type, what you got stuck on, and the explanation that finally made it click. 😜
